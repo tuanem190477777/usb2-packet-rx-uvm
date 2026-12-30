@@ -1,0 +1,14 @@
++incdir+../vip
++incdir+../env
++incdir+../tests
+../rtl/m_usb2_crc5.sv
+../rtl/m_usb2_crc16.sv
+../rtl/m_usb2_lnkrx.sv
+../vip/usb_rx_if.sv
+../vip/usb_rx_vip_pkg.sv
+../env/usb_link_if.sv
+../env/usb_rx_env_pkg.sv
+../tests/usb_rx_test_pkg.sv
+../tb/usb_rx_sva.sv
+../tb/usb_rx_bind.sv
+../tb/tb_top.sv
