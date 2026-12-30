@@ -1,0 +1,7 @@
+*.log
+xcelium.d/
+cov_work/
+*.vcd
+
+# Design under test, downloaded by sim/get_rtl.sh
+rtl/
